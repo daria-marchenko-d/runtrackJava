@@ -14,9 +14,11 @@ package jour01.job00;
 
 //II mistake :
 // syntax error - Job.java:14: error: ';' expected
-public class Job {
-    public static void main(String[] args){
-       System.out.println("Hello world")
-      }
-    }
+//public class Job {
+  //  public static void main(String[] args){
+    //   System.out.println("Hello world")
+      //}
+    //}
+
+// III mistake
 
