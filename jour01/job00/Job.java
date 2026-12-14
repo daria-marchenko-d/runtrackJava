@@ -20,5 +20,9 @@ package jour01.job00;
       //}
     //}
 
-// III mistake
+public class Job {
+    public static void main(String[] args) {
+        System.out.println(java.util.Arrays.toString(args));
+    }
+}
 
